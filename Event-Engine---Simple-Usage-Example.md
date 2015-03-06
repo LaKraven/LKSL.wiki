@@ -1,6 +1,18 @@
 # Event Engine
 ## Simple Usage Example
 
+## Contents:
+* [What is the Event Engine?](https://github.com/LaKraven/LKSL/wiki/Event-Engine---Simple-Usage-Example#what-is-the-event-engine)
+* [Units to Include](https://github.com/LaKraven/LKSL/wiki/Event-Engine---Simple-Usage-Example#units-to-include)
+* [Defining a custom Event Type](https://github.com/LaKraven/LKSL/wiki/Event-Engine---Simple-Usage-Example#defining-a-custom-event-type)
+    * [Lifetime Control](https://github.com/LaKraven/LKSL/wiki/Event-Engine---Simple-Usage-Example#important-note-lifetime-control)
+* [Defining an Event Listener](https://github.com/LaKraven/LKSL/wiki/Event-Engine---Simple-Usage-Example#defining-an-event-listener)
+* [Defining an Event Thread](https://github.com/LaKraven/LKSL/wiki/Event-Engine---Simple-Usage-Example#defining-an-event-thread)
+    * [What is an Event Thread?](https://github.com/LaKraven/LKSL/wiki/Event-Engine---Simple-Usage-Example#what-is-an-event-thread)
+    * [On to the code!](https://github.com/LaKraven/LKSL/wiki/Event-Engine---Simple-Usage-Example#on-to-the-code)
+    * [Freeing/Finalizing an Event Thread](https://github.com/LaKraven/LKSL/wiki/Event-Engine---Simple-Usage-Example#important-note-freeingfinalizing-an-event-thread)
+* [Preparing and Dispatching an Event](https://github.com/LaKraven/LKSL/wiki/Event-Engine---Simple-Usage-Example#preparing-and-dispatching-an-event)
+
 ### What is the _Event Engine_?
 The _LKSL Event Engine_ is a system to enable entirely uncoupled communication between modules (typically represented as _Event Threads_). _ModuleA_ dispatches an _Event_ through either a Queue or Stack. _ModuleB_ contains an _Event Listener_ that happens to be interested in the _Event_ dispatched by _ModuleA_. Each time that _Event Type_ is processed through the _Event Engine_, the _Event Listener_ contained in _ModuleB_ is invoked.
 
