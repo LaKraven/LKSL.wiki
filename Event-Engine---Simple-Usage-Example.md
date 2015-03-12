@@ -151,9 +151,12 @@ We can prepare and dispatch an _Event_ from anywhere in our code. We do not need
 
 Here's the most simple possible example of preparing and dispatching our `TMyEvent` example:
 ```pascal
+  // Through the Queue...
   TMyEvent.Create('Bar').Queue;
+  // ... or through the Stack...
+  TMyEvent.Create('Bar').Stack;
 ```
-This will create an instance of `TMyEvent`, initialize the value for property `Foo` to the value of "Bar", then Dispatch the instance through the Queue.
+This will create an instance of `TMyEvent`, initialize the value for property `Foo` to the value of "Bar", then Dispatch the instance through the Queue (_or Stack, respectively_).
 
 ## Donations
 Donations (while by no means mandatory) are always appreciated, and can be made by clicking the button to the right: <a href="https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=84FXYZX27EUJL"><img src="https://www.paypalobjects.com/en_US/GB/i/btn/btn_donateCC_LG.gif" alt="[paypal]" /></a>
