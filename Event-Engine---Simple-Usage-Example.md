@@ -14,15 +14,7 @@
 * [Preparing and Dispatching an Event](#preparing-and-dispatching-an-event)
 
 ### What is the _Event Engine_?
-The _LKSL Event Engine_ is a system to enable entirely uncoupled communication between modules (typically represented as _Event Threads_). _ModuleA_ dispatches an _Event_ through either a Queue or Stack. _ModuleB_ contains an _Event Listener_ that happens to be interested in the _Event_ dispatched by _ModuleA_. Each time that _Event Type_ is processed through the _Event Engine_, the _Event Listener_ contained in _ModuleB_ is invoked.
-
-_Events_ provide _data_, not functionality, and this _data_ is consumed by the _Event Listeners_ in order for the receiving module(s) to serve their purpose(s).
-
-It's important to keep in mind that _ModuleA_ has no awareness of the existence of _ModuleB_, and _ModuleB_ has no awareness of the existence of _ModuleA_. There is no need for these modules to have any direct communication, because the _Event Engine_ facilitates communication on their behalf.
-
-As a direct result, _ModuleC_ could _also_ register an _Event Listener_ that is _also_ interested in the _Event Type_ being dispatched by _ModuleA_. The respective _Event Listeners_ belonging to both _ModuleB_ and _ModuleC_ will both be invoked by the _Events_ being dispatched from _ModuleA_.
-
-Again, Modules A, B and C have no awareness of each other's existence.
+If you haven't done so already, you should first read the [Event Engine Introduction](https://github.com/LaKraven/LKSL/wiki/Event-Engine---Introduction) article here on the LKSL Wiki.
 
 ### Units to Include
 For the sake of inlining often-used (but small) routines across virtually every Class Type in the LKSL, you should include a reference to `System.SyncObjs` into the _Uses_ section of any unit interacting with the LKSL. If you don't, you'll get compiler warnings informing you that certain methods could not be properly inlined.
