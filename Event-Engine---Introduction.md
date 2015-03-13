@@ -10,6 +10,7 @@
     * [An *Event* is *not* a *Task*!](#an-event-is-not-a-task)
 * [What is an *Event Listener*?](#what-is-an-event-listener)
 * [Uncoupled Modular Design](#uncoupled-modular-design)
+* [Simple Usage Example](#simple-usage-example)
 
 ### What is the *Event Engine*?
 #### In a nutshell...
@@ -54,3 +55,8 @@ The idea is that a program consisting of three modules (*ModuleA, ModuleB, and M
 Better still, if we decide to extend our application with new functionality based on the *Information* contained in the aforementioned *Event Type*, we could introduce *ModuleD*, again with an *Event Listener* interested in the *Event Type* for which *ModuleA* is dispatching instances. *ModuleD* can then consume this same information in an entirely different way.
 Best of all, this new functionality can be introduced without having to make *any* modifications to the existing *Modules*.
 
+### Simple Usage Example
+You can learn how to integrate the _LKSL Event Engine_ into your systems by reading the [Simple Usage Example](https://github.com/LaKraven/LKSL/wiki/Event-Engine---Simple-Usage-Example) here on the LKSL Wiki!
+
+## Donations
+Donations (while by no means mandatory) are always appreciated, and can be made by clicking the button to the right: <a href="https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=84FXYZX27EUJL"><img src="https://www.paypalobjects.com/en_US/GB/i/btn/btn_donateCC_LG.gif" alt="[paypal]" /></a>
