@@ -134,7 +134,7 @@ end;
 ```
 There we have the most simple possible implementation of an _Event Thread_, with a single _Event Listener_ to process a single _Event Type_.
 
-We can register as many _Listeners_ as we want, for as many _Event Types_ as we want.
+On any given `TLKEventThread` descendant type, we can register as many _Listeners_ as we want, for as many _Event Types_ as we want.
 
 ##### Important Note: Freeing/Finalizing an Event Thread:
 Assuming that we have a variable defined as follows:
