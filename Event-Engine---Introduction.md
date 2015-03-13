@@ -5,7 +5,8 @@
 
 ## Contents:
 * [What is the Event Engine?](#what-is-the-event-engine)
-    * [Lifetime Control](#in-a-nutshell)
+    * [In a nutshell...](#in-a-nutshell)
+* [Uncoupled Modular Design](#uncoupled-modular-design)
 
 ### What is the *Event Engine*?
 #### In a nutshell...
