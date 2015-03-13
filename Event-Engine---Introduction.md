@@ -6,9 +6,9 @@
 ## Contents:
 * [What is the *Event Engine*?](#what-is-the-event-engine)
     * [In a nutshell...](#in-a-nutshell)
-* [What is an *Event*?](what-is-an-event)
-    * [An *Event* is *not* a *Task*!](an-event-is-not-a-task)
-* [What is an *Event Listener*?](what-is-an-event-listener)
+* [What is an *Event*?](#what-is-an-event)
+    * [An *Event* is *not* a *Task*!](#an-event-is-not-a-task)
+* [What is an *Event Listener*?](#what-is-an-event-listener)
 * [Uncoupled Modular Design](#uncoupled-modular-design)
 
 ### What is the *Event Engine*?
