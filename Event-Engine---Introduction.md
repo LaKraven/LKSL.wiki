@@ -19,7 +19,7 @@ The *LKSL Event Engine* is a system to enable *entirely uncoupled* communication
 An *Event* is nothing more than a block of *Information*. The *Event Type* defines the *context* of that information, and the *Event* itself provides the *Information* that is to be consumed by *Listeners* on all relevant *Event Threads*.
 
 If, for example, we want to dispatch an *Event* each time we take a reading from a temperature probe, then the *Event Type* may be something like `TTemperatureReadingEvent`, to specify its *context*.
-`TTemperatureReadingEvent` will then (logically) contain a `Temperature` value. This `Temperature` value then represents the *Information* contained within this *Event*.
+`TTemperatureReadingEvent` will then (logically) contain a `Temperature` value. This `Temperature` value represents the *Information* contained within this *Event*.
 
 #### An *Event* is *not* a *Task*!
 It is very important that we recognize the distinction between an *Event*, and a *Task*.
