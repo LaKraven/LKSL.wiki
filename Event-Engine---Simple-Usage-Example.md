@@ -96,6 +96,8 @@ An _Event Thread Type_ is a specialized descendant of `TLKThread`, which expands
 
 This is achieved _without losing the High Precision behaviour of `TLKThread`_, meaning you can still use them to produce Render and Simulation loops (as two examples).
 
+> Note that you must **not** ever create an instance of `TLKEventThread` itself. You can only *inherit* from it to define your own as shown in the example source below.
+
 ##### On to the code!
 So, with a little insight into what an _Event Thread_ actually is, let's define one for our example _Listener_:
 ```pascal
