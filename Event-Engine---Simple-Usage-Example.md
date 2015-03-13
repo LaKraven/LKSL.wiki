@@ -25,11 +25,11 @@ As a direct result, _ModuleC_ could _also_ register an _Event Listener_ that is 
 Again, Modules A, B and C have no awareness of each other's existence.
 
 ### Units to Include
-For the sake of inlining often-used (but small) routines across virtually every Class Type in the LKSL, you should include a reference to **System.SyncObjs** into the _Uses_ section of any unit interacting with the LKSL. If you don't, you'll get compiler warnings informing you that certain methods could not be properly inlined.
+For the sake of inlining often-used (but small) routines across virtually every Class Type in the LKSL, you should include a reference to `System.SyncObjs` into the _Uses_ section of any unit interacting with the LKSL. If you don't, you'll get compiler warnings informing you that certain methods could not be properly inlined.
 
-For any Unit implementing any class in the Event Engine (_such as defining a new Event Type, Event Listener Type, or Event Thread Type_), you need to include a reference to **LKSL.Events.Main** in the _Uses_ section.
+For any Unit implementing any class in the Event Engine (_such as defining a new Event Type, Event Listener Type, or Event Thread Type_), you need to include a reference to `LKSL.Events.Main` in the _Uses_ section.
 
-> It may also be beneficial (_when defining an Event Thread Type_) to include a reference to **LKSL.Threads.Main** in the _Uses_ section. This is, again, for the sake of code inlining.
+> It may also be beneficial (_when defining an Event Thread Type_) to include a reference to `LKSL.Threads.Main` in the _Uses_ section. This is, again, for the sake of code inlining.
 
 ### Defining a custom Event Type
 Event Types inherit from their common Base Type, `TLKEvent`.
